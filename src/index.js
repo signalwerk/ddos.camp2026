@@ -36,6 +36,9 @@ const htmlProcessors = {
       includes: "Saved in parser cache with",
     });
     removeCommentsIf($, {
+      includes: "Transclusion expansion time report",
+    });
+    removeCommentsIf($, {
       includes: "NewPP limit report",
     });
     // This function removes old IE conditional comments from the HTML.
