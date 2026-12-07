@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:15 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:45 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "keep-alive",
@@ -11,17 +11,17 @@
       "vary": "Accept-Encoding,Cookie",
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
       "cache-control": "private, must-revalidate, max-age=0",
-      "x-request-id": "apKrVyV9P_eMVwDahvD0UgAAAd0",
+      "x-request-id": "axbHTWcLkjB3yPbs_uT9UgAAADQ",
       "last-modified": "Mon, 20 Jul 2026 19:51:24 GMT",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=M9h6w%2BW4rmz811znnpBiH%2FM24jdSvYu8VqwYRHHtUaQjn43NRCsiM6YmtxVYNnIgDOatfXcXcfJ5fukG0j9YrYWD1sO4yfAGAEOBSqm1pEhbyCIUnCtMmPzA%2BKT0pXjxdlrMuEQbfNfEqAnBGlD4eo0oUQ%3D%3D\"}]}",
       "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
       "cf-cache-status": "DYNAMIC",
-      "cf-ray": "a32aa6802eb61a65-ZRH",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=KwhFLaeHnR94daJKzUjMj5%2BDKigb3IYx3aS8UzEo92OIU2TKWnTngLfwBgU9HOFmNedfd%2BbYlrgRExFoU1jVRaE6A6TR1P9hONn0jpc50gXTK1ccHgvqiSMBpHWyi22XwFuHrB2JeQ%3D%3D\"}]}",
+      "cf-ray": "a6645543ab454335-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/Benutzer:Signalwerk",
-    "timestamp": "2026-08-29T09:50:15.157Z"
+    "timestamp": "2026-12-07T14:48:45.692Z"
   },
   "hasData": true
 }

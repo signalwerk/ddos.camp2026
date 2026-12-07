@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:15 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:46 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "keep-alive",
@@ -11,17 +11,17 @@
       "vary": "Accept-Encoding,Cookie",
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
       "cache-control": "private, must-revalidate, max-age=0",
-      "x-request-id": "apKrVyV9P_eMVwDahvD0VQAAAcA",
+      "x-request-id": "axbHTp_Jp4oeQqDyTLgO-gAAAY0",
       "last-modified": "Thu, 27 Aug 2026 19:58:11 GMT",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=fMJKWuzzCTwCX9F3hcGA6z%2F3gcH0TpvJ6cyN3odQla7QcJO%2FNbio2A%2FXIz69ecZE7ZrZ%2BImrGIeWj%2F81khvQRKxWg0V9PH21dZ%2F%2B%2FklK%2FmoVgJtC1wYzYziWikp2E8bcwBUHKTkps3qRHRAqP3jZm3yeZA%3D%3D\"}]}",
       "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
       "cf-cache-status": "DYNAMIC",
-      "cf-ray": "a32aa6828fc303af-ZRH",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=bJH%2B79cfqz1KxEuiCFWqH5qFZM5bdDPe9QM4FioRDnnxM%2BxgFWODYdPsjXWu%2FaGweSQ1XEEOXSyyg9XHIgb1UnI656Q%2B2s%2B5L6jikH%2BzL6nf4fWh%2F%2FNsy68FOZmIa3mwk1o%2BpEtLTA%3D%3D\"}]}",
+      "cf-ray": "a66455497d6e0d25-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/Benutzer:Birdy1976",
-    "timestamp": "2026-08-29T09:50:15.545Z"
+    "timestamp": "2026-12-07T14:48:46.573Z"
   },
   "hasData": true
 }

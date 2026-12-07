@@ -8,25 +8,25 @@
       "last-modified": "Mon, 20 Jul 2026 19:47:06 GMT",
       "access-control-allow-origin": "*",
       "etag": "\"6a5e7b3a-15820\"",
-      "expires": "Sat, 29 Aug 2026 20:35:51 GMT",
+      "expires": "Mon, 07 Dec 2026 14:19:41 GMT",
       "cache-control": "max-age=600",
       "x-proxy-cache": "MISS",
-      "x-github-request-id": "41E0:250B21:213D7A3:2190A8D:6A93404F",
-      "x-github-edge-region": "fra",
+      "x-github-request-id": "D6D6:AB090:3BFC05:46CC2D:6B16BE24",
+      "x-github-edge-region": "switzerlandnorth",
       "accept-ranges": "bytes",
-      "age": "282",
-      "date": "Sat, 29 Aug 2026 21:03:26 GMT",
+      "age": "0",
+      "date": "Mon, 07 Dec 2026 14:48:51 GMT",
       "via": "1.1 varnish",
-      "x-served-by": "cache-vie6355-VIE",
+      "x-served-by": "cache-vie6329-VIE",
       "x-cache": "HIT",
       "x-cache-hits": "0",
-      "x-timer": "S1788037407.984919,VS0,VE2",
+      "x-timer": "S1796654931.880083,VS0,VE161",
       "vary": "Accept-Encoding",
-      "x-fastly-request-id": "c925cdc69d0d687016a586bb20f9432c24d0eb8c"
+      "x-fastly-request-id": "5f03c0b0e59ff1bd47e1e4655449c703a1d4abf3"
     },
     "status": 200,
     "uri": "https://media.ddos.odenwilusenz.ch/current-wiki-logo.png",
-    "timestamp": "2026-08-29T21:03:26.902Z"
+    "timestamp": "2026-12-07T14:48:51.097Z"
   },
   "hasData": true
 }

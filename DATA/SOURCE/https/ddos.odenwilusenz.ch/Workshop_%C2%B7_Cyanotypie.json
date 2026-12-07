@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:18 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:51 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "keep-alive",
@@ -11,17 +11,18 @@
       "vary": "Accept-Encoding,Cookie",
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
       "cache-control": "private, must-revalidate, max-age=0",
-      "x-request-id": "apKrWnrETjm7t7Uglpb4iAAAAb8",
+      "x-request-id": "axbHUvYCvQ_Ki_kcG4qzcAAAAdI",
+      "set-cookie": "cpPosIndex=2%401796654930%2313ad2b6881b8adf5ab2984fdc1d3489d; expires=Mon, 07 Dec 2026 14:49:00 GMT; Max-Age=10; path=/; secure; HttpOnly",
       "last-modified": "Sat, 14 Mar 2026 16:11:54 GMT",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=R71P5yBNtd%2Bxn4oI4NEmheagGLDoOozBhK5SRmUluJVfnYDpIqpuTZG5XBHEkz5kIGHgE7la405tNlg0%2FWTGQvCJpZqclAa%2BMei1R5ydeBu9pVosLamJyQR%2F%2BRYvGTHiDVparTRSRw%3D%3D\"}]}",
       "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
       "cf-cache-status": "DYNAMIC",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=c37Q%2Bk8YqB35db9k%2BwFOw8Nwvp8n98ZLCYT%2FN7sykVJ%2FP3%2BOHjZ%2FHCvNPAQz6QT%2BRrcOWlYChMAKSMWabLEIr%2BATi0UN4C%2FGgernefLgPBFlBxoNF01q7qQ%2B98bosqzB8aZuFf6zfDmCRdWdlRo0NRtlCQ%3D%3D\"}]}",
-      "cf-ray": "a32aa6928e59862a-ZRH",
+      "cf-ray": "a66455660ab10d25-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/Workshop_%C2%B7_Cyanotypie",
-    "timestamp": "2026-08-29T09:50:18.137Z"
+    "timestamp": "2026-12-07T14:48:51.103Z"
   },
   "hasData": true
 }

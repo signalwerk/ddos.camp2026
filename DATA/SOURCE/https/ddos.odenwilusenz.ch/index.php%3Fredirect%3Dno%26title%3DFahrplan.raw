@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <title>Fahrplan – DDOS</title>
-<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":[",\t.",".\t,"],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],"wgRequestId":"apKrX3rETjm7t7Uglpb4mgAAAaI","wgCSPNonce":false,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Fahrplan","wgTitle":"Fahrplan","wgCurRevisionId":401,"wgRevisionId":401,"wgArticleId":82,"wgIsArticle":true,"wgIsRedirect":true,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageContentLanguage":"de","wgPageContentModel":"wikitext","wgRelevantPageName":"Fahrplan","wgRelevantArticleId":82,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgVector2022PreviewPages":[]};RLSTATE={"site.styles":"ready","user.styles":"ready","user":
+<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":[",\t.",".\t,"],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],"wgRequestId":"axbHVvYCvQ_Ki_kcG4q0MQAAAf8","wgCSPNonce":false,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Fahrplan","wgTitle":"Fahrplan","wgCurRevisionId":401,"wgRevisionId":401,"wgArticleId":82,"wgIsArticle":true,"wgIsRedirect":true,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageContentLanguage":"de","wgPageContentModel":"wikitext","wgRelevantPageName":"Fahrplan","wgRelevantArticleId":82,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgVector2022PreviewPages":[]};RLSTATE={"site.styles":"ready","user.styles":"ready","user":
 "ready","user.options":"loading","mediawiki.action.view.redirectPage":"ready","skins.vector.styles.legacy":"ready"};RLPAGEMODULES=["site","mediawiki.page.ready","skins.vector.legacy.js"];</script>
 <script>(RLQ=window.RLQ||[]).push(function(){mw.loader.implement("user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});});});</script>
 <link rel="stylesheet" href="/load.php?lang=de&amp;modules=mediawiki.action.view.redirectPage%7Cskins.vector.styles.legacy&amp;only=styles&amp;skin=vector"/>
@@ -38,11 +38,11 @@
 		<div id="mw-content-text" class="mw-body-content mw-content-ltr" lang="de" dir="ltr"><div class="mw-parser-output"><div class="redirectMsg"><p>Weiterleitung nach:</p><ul class="redirectText"><li><a href="/Fahrplan_2025" title="Fahrplan 2025">Fahrplan 2025</a></li></ul></div>
 <!-- 
 NewPP limit report
-Cached time: 20260829095023
+Cached time: 20261207144854
 Cache expiry: 86400
 Reduced expiry: false
 Complications: []
-CPU time usage: 0.006 seconds
+CPU time usage: 0.001 seconds
 Real time usage: 0.001 seconds
 Preprocessor visited node count: 0/1000000
 Post‐expand include size: 0/2097152 bytes
@@ -57,7 +57,7 @@ Transclusion expansion time report (%,ms,calls,template)
 100.00%    0.000      1 -total
 -->
 
-<!-- Saved in parser cache with key arucoras_mwi1-mw_:pcache:idhash:82-0!canonical and timestamp 20260829095023 and revision id 401.
+<!-- Saved in parser cache with key arucoras_mwi1-mw_:pcache:idhash:82-0!canonical and timestamp 20261207144854 and revision id 401.
  -->
 </div>
 <div class="printfooter" data-nosnippet="">Abgerufen von „<a dir="ltr" href="https://ddos.odenwilusenz.ch/index.php?title=Fahrplan&amp;oldid=401">http://ddos.odenwilusenz.ch/index.php?title=Fahrplan&amp;oldid=401</a>“</div></div>
@@ -246,7 +246,7 @@ Transclusion expansion time report (%,ms,calls,template)
 
 <footer id="footer" class="mw-footer" role="contentinfo" >
 	<ul id="footer-info">
-	<li id="footer-info-lastmod"> Diese Seite wurde zuletzt am 14. März 2026 um 18:10 Uhr bearbeitet.</li>
+	<li id="footer-info-lastmod"> Diese Seite wurde zuletzt am 14. März 2026 um 17:10 Uhr bearbeitet.</li>
 </ul>
 
 	<ul id="footer-places">
@@ -261,6 +261,6 @@ Transclusion expansion time report (%,ms,calls,template)
 
 </footer>
 
-<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"limitreport":{"cputime":"0.006","walltime":"0.001","ppvisitednodes":{"value":0,"limit":1000000},"postexpandincludesize":{"value":0,"limit":2097152},"templateargumentsize":{"value":0,"limit":2097152},"expansiondepth":{"value":0,"limit":100},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%    0.000      1 -total"]},"cachereport":{"timestamp":"20260829095023","ttl":86400,"transientcontent":false}}});mw.config.set({"wgBackendResponseTime":170});});</script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a32aa6b4f9b01a65',t:'MTc4Nzk5NzAyMw=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"limitreport":{"cputime":"0.001","walltime":"0.001","ppvisitednodes":{"value":0,"limit":1000000},"postexpandincludesize":{"value":0,"limit":2097152},"templateargumentsize":{"value":0,"limit":2097152},"expansiondepth":{"value":0,"limit":100},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%    0.000      1 -total"]},"cachereport":{"timestamp":"20261207144854","ttl":86400,"transientcontent":false}}});mw.config.set({"wgBackendResponseTime":108});});</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a664557c5e0d0d25',t:'MTc5NjY1NDkzNA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a664557c5e0d0d25',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <title>Vortrag · Agentisches Programmieren mit freier Software – DDOS</title>
-<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":[",\t.",".\t,"],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],"wgRequestId":"apKrV3rETjm7t7Uglpb4ewAAAas","wgCSPNonce":false,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Vortrag_·_Agentisches_Programmieren_mit_freier_Software","wgTitle":"Vortrag · Agentisches Programmieren mit freier Software","wgCurRevisionId":462,"wgRevisionId":462,"wgArticleId":86,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageContentLanguage":"de","wgPageContentModel":"wikitext","wgRelevantPageName":"Vortrag_·_Agentisches_Programmieren_mit_freier_Software","wgRelevantArticleId":86,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":
+<script>document.documentElement.className="client-js";RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":[",\t.",".\t,"],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],"wgRequestId":"axbHUvYCvQ_Ki_kcG4qzYAAAAcw","wgCSPNonce":false,"wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Vortrag_·_Agentisches_Programmieren_mit_freier_Software","wgTitle":"Vortrag · Agentisches Programmieren mit freier Software","wgCurRevisionId":462,"wgRevisionId":462,"wgArticleId":86,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageContentLanguage":"de","wgPageContentModel":"wikitext","wgRelevantPageName":"Vortrag_·_Agentisches_Programmieren_mit_freier_Software","wgRelevantArticleId":86,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":
 true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgVector2022PreviewPages":[]};RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.options":"loading","skins.vector.styles.legacy":"ready"};RLPAGEMODULES=["site","mediawiki.page.ready","skins.vector.legacy.js"];</script>
 <script>(RLQ=window.RLQ||[]).push(function(){mw.loader.implement("user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});});});</script>
 <link rel="stylesheet" href="/load.php?lang=de&amp;modules=skins.vector.styles.legacy&amp;only=styles&amp;skin=vector"/>
@@ -45,11 +45,11 @@ true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgVector2022PreviewPages":[]
 </p>
 <!-- 
 NewPP limit report
-Cached time: 20260828225141
+Cached time: 20261207104144
 Cache expiry: 86400
 Reduced expiry: false
 Complications: []
-CPU time usage: 0.006 seconds
+CPU time usage: 0.001 seconds
 Real time usage: 0.003 seconds
 Preprocessor visited node count: 1/1000000
 Post‐expand include size: 0/2097152 bytes
@@ -64,7 +64,7 @@ Transclusion expansion time report (%,ms,calls,template)
 100.00%    0.000      1 -total
 -->
 
-<!-- Saved in parser cache with key arucoras_mwi1-mw_:pcache:idhash:86-0!canonical and timestamp 20260828225141 and revision id 462.
+<!-- Saved in parser cache with key arucoras_mwi1-mw_:pcache:idhash:86-0!canonical and timestamp 20261207104144 and revision id 462.
  -->
 </div>
 <div class="printfooter" data-nosnippet="">Abgerufen von „<a dir="ltr" href="https://ddos.odenwilusenz.ch/index.php?title=Vortrag_·_Agentisches_Programmieren_mit_freier_Software&amp;oldid=462">http://ddos.odenwilusenz.ch/index.php?title=Vortrag_·_Agentisches_Programmieren_mit_freier_Software&amp;oldid=462</a>“</div></div>
@@ -253,7 +253,7 @@ Transclusion expansion time report (%,ms,calls,template)
 
 <footer id="footer" class="mw-footer" role="contentinfo" >
 	<ul id="footer-info">
-	<li id="footer-info-lastmod"> Diese Seite wurde zuletzt am 27. August 2026 um 18:58 Uhr bearbeitet.</li>
+	<li id="footer-info-lastmod"> Diese Seite wurde zuletzt am 27. August 2026 um 17:58 Uhr bearbeitet.</li>
 </ul>
 
 	<ul id="footer-places">
@@ -268,6 +268,6 @@ Transclusion expansion time report (%,ms,calls,template)
 
 </footer>
 
-<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"limitreport":{"cputime":"0.006","walltime":"0.003","ppvisitednodes":{"value":1,"limit":1000000},"postexpandincludesize":{"value":0,"limit":2097152},"templateargumentsize":{"value":0,"limit":2097152},"expansiondepth":{"value":1,"limit":100},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%    0.000      1 -total"]},"cachereport":{"timestamp":"20260828225141","ttl":86400,"transientcontent":false}}});mw.config.set({"wgBackendResponseTime":120});});</script>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a32aa6835f9e1a65',t:'MTc4Nzk5NzAxNQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgPageParseReport":{"limitreport":{"cputime":"0.001","walltime":"0.003","ppvisitednodes":{"value":1,"limit":1000000},"postexpandincludesize":{"value":0,"limit":2097152},"templateargumentsize":{"value":0,"limit":2097152},"expansiondepth":{"value":1,"limit":100},"expensivefunctioncount":{"value":0,"limit":100},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":0,"limit":5000000},"timingprofile":["100.00%    0.000      1 -total"]},"cachereport":{"timestamp":"20261207104144","ttl":86400,"transientcontent":false}}});mw.config.set({"wgBackendResponseTime":107});});</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6645561a8510d25',t:'MTc5NjY1NDkzMA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6645561a8510d25',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:16 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:47 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "keep-alive",
@@ -11,17 +11,20 @@
       "vary": "Accept-Encoding,Cookie",
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
       "cache-control": "private, must-revalidate, max-age=0",
-      "x-request-id": "apKrWCV9P_eMVwDahvD0WgAAAcA",
+      "x-request-id": "axbHT5_Jp4oeQqDyTLgPBQAAAY0",
+      "set-cookie": "cpPosIndex=1%401796654927%23db4b69131024e237533de921dfcc1b9c; expires=Mon, 07 Dec 2026 14:48:57 GMT; Max-Age=10; path=/; secure; HttpOnly",
       "last-modified": "Fri, 22 Aug 2025 20:13:43 GMT",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tCyY%2B9zrMhEwsigI3EXFqXbNNWwOM8XY1tIvmcX5j8cnhJyL6n5aqT%2F9A3ZVSXkL%2BmS9gu3O4FQXqUXrFsggP16lpL2TvNGimObOfRh0i6uksXyed7yZtFUAE5Yh5gwTWo6lsDJYJbFhwNdf1KlRF17xkg%3D%3D\"}]}",
-      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "content-security-policy-report-only": "script-src 'unsafe-inline' 'unsafe-eval'; connect-src 'none'; report-uri https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=Y_jEMgui.Iqz9JsJQr21DjqiXkYhdX7sTuAYHJLouls-1796654927.0290766-1.0.1.1-D_hXIBRDFyVa5eDKode1MJXElNRbMKNrEanF8lMRPNFf4MPYwlsSs2Mjpm6Wbet3c3CJ76XSO5XTFWRRZ.VfdrUqpfupo.PLZPD6bX8T5OUwfFTh3.rhlDWhALI8kPu09ok9dqOd7yexhHBmD_WBhGm26A8Wna8GLs5R6yY.yeeq_FCaU.hGAw1vau3qj_tD; report-to cf-csp-endpoint",
       "cf-cache-status": "BYPASS",
-      "cf-ray": "a32aa68699e603af-ZRH",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nz8st5%2FQSmiuJ7CgXmvx22D%2FJY%2FM78Xqz%2BQh8g9AX2L8jmatmxHwRkxfwMVXQ7xNpT%2FgNBQnC9GfD3ZEVFtaEMgxAJBrD2Y3iEiLh018mNM9VmvlR4xJQO0TuXQkN5VO4RIcBJIIoQ%3D%3D\"}]}, {\"group\":\"cf-csp-endpoint\",\"max_age\":86400,\"endpoints\":[{\"url\":\"https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=Y_jEMgui.Iqz9JsJQr21DjqiXkYhdX7sTuAYHJLouls-1796654927.0290766-1.0.1.1-D_hXIBRDFyVa5eDKode1MJXElNRbMKNrEanF8lMRPNFf4MPYwlsSs2Mjpm6Wbet3c3CJ76XSO5XTFWRRZ.VfdrUqpfupo.PLZPD6bX8T5OUwfFTh3.rhlDWhALI8kPu09ok9dqOd7yexhHBmD_WBhGm26A8Wna8GLs5R6yY.yeeq_FCaU.hGAw1vau3qj_tD\"}]}",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "reporting-endpoints": "cf-csp-endpoint=\"https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=Y_jEMgui.Iqz9JsJQr21DjqiXkYhdX7sTuAYHJLouls-1796654927.0290766-1.0.1.1-D_hXIBRDFyVa5eDKode1MJXElNRbMKNrEanF8lMRPNFf4MPYwlsSs2Mjpm6Wbet3c3CJ76XSO5XTFWRRZ.VfdrUqpfupo.PLZPD6bX8T5OUwfFTh3.rhlDWhALI8kPu09ok9dqOd7yexhHBmD_WBhGm26A8Wna8GLs5R6yY.yeeq_FCaU.hGAw1vau3qj_tD\"",
+      "cf-ray": "a664554dede624e0-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/Datei:Odenwilusenz_Bar.jpg",
-    "timestamp": "2026-08-29T09:50:16.298Z"
+    "timestamp": "2026-12-07T14:48:47.362Z"
   },
   "hasData": true
 }

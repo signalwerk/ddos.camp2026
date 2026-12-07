@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:16 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:49 GMT",
       "content-type": "image/jpeg",
       "content-length": "44191",
       "connection": "keep-alive",
@@ -9,17 +9,16 @@
       "last-modified": "Mon, 06 Mar 2023 05:27:49 GMT",
       "etag": "\"ac9f-5f6348e46cf33\"",
       "accept-ranges": "bytes",
-      "age": "2562",
       "cache-control": "max-age=14400",
-      "cf-cache-status": "HIT",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=JGdpFJQLugsHMDn48OWbA9ueDt0LHre9rabRDPM2eBR6XwmUTZprTXBZSfINnKYWO9ApQBK5IHIWhEoNxaGLXHRLMRpuF7ejsf05CIBeTYU43rbkag7NGwbZ9b%2Bj46RZPQ5RvZc0W0%2FoWbxJeI08l2UVNg%3D%3D\"}]}",
+      "cf-cache-status": "REVALIDATED",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tbqW%2Bp00tqxhWWFqncCivNgS1GY%2B%2BgIDvTE2onHKtguj2XbphXYYvi9HNzn0zz6dx48muSliEDWbiYbYZiEv4nPDBTqzfSTyc91z30G1DwiDmQM6x0uxBTvnTJ7BFjdahPODUhyI2g%3D%3D\"}]}",
       "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-      "cf-ray": "a32aa68bca7b862a-ZRH",
+      "cf-ray": "a664555f78d74335-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/images/thumb/3/3f/Odenwilusenz_Baumhaus_Nacht.jpg/600px-Odenwilusenz_Baumhaus_Nacht.jpg",
-    "timestamp": "2026-08-29T09:50:16.867Z"
+    "timestamp": "2026-12-07T14:48:49.865Z"
   },
   "hasData": true
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:15 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:50 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "keep-alive",
@@ -11,17 +11,17 @@
       "vary": "Accept-Encoding,Cookie",
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
       "cache-control": "private, must-revalidate, max-age=0",
-      "x-request-id": "apKrV3rETjm7t7Uglpb4egAAAY0",
+      "x-request-id": "axbHUvYCvQ_Ki_kcG4qzXwAAAd4",
       "last-modified": "Thu, 27 Aug 2026 19:57:33 GMT",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HZmZQUvF%2Bc70bsIK%2FMIHSu4BoS2X0MYpQr0aGVy2Q80neuBgcOXCGGdDyR68r0DWMCNTG7gq9BQnF8XxhDmzfX%2FAgaFzIA72MZUWmkEXTLiBWi6iRDc5sFxBfqHkiNUFRqS3hBAHOQ%3D%3D\"}]}",
       "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
       "cf-cache-status": "DYNAMIC",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=L1TH40mNAks5ODzMXya%2BOaW9FUgA%2F17COUNH1J4FDaipjs1WH7TIAbyZav0QnTIrQJOOYwmttEGqfik5ylankeYKN5psWWfnfhdrhiOFHyAp0v7UyD4%2FJRDnySto5HDl8zC58BuabMjfQfilcmIL2gWoJg%3D%3D\"}]}",
-      "cf-ray": "a32aa682feb6862a-ZRH",
+      "cf-ray": "a66455619f0424e0-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/Urbanes_G%C3%A4rtnern_%C2%B7_Etagenzwiebeln_pflanzen,_pflegen,_ernten",
-    "timestamp": "2026-08-29T09:50:15.593Z"
+    "timestamp": "2026-12-07T14:48:50.308Z"
   },
   "hasData": true
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:18 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:51 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "keep-alive",
@@ -11,17 +11,19 @@
       "vary": "Accept-Encoding,Cookie",
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
       "cache-control": "private, must-revalidate, max-age=0",
-      "x-request-id": "apKrWiV9P_eMVwDahvD0YgAAAco",
+      "x-request-id": "axbHU_YCvQ_Ki_kcG4qznwAAAec",
       "last-modified": "Fri, 22 Aug 2025 20:13:43 GMT",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RS9ffBw9CMr5doqmRVE4lHGdJKeSMRFKhAihbrvE3ksx7YDXeEOrR74MvZm9vGykW9%2BS0gGqrN8w%2FlVOZQll11%2BVJhI9pY47d9xhQHxD0Q2lfUlCbF2ywUN3ll34yGZhuuy88KhQ%2BC0bHmPqGEBTGZPu7g%3D%3D\"}]}",
-      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "reporting-endpoints": "cf-csp-endpoint=\"https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=BaZak1kK7NohJNkY2BIMGuxIcHKjw_lurSVHLHvpxQs-1796654931.3248727-1.0.1.1-sAK0ERhEbiQM7V2PxgcUr8Q9N2MBcqtZM2TjmEjY.JEYj7_2KjY_L0DUKdu0fWjb1cdmCvErCgKC.Y_8VfcM9R7.rk.D6GVk_GD7DuU45JOP6_meFwet2YrjC9YR3WBE6XLBc6JlUXjVcD_mYmbHmoEZwoTaVEvkiM5dVoJaGSLSL6xX3df41WuRv5zg5eCI\"",
+      "content-security-policy-report-only": "script-src 'unsafe-inline' 'unsafe-eval'; connect-src 'none'; report-uri https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=BaZak1kK7NohJNkY2BIMGuxIcHKjw_lurSVHLHvpxQs-1796654931.3248727-1.0.1.1-sAK0ERhEbiQM7V2PxgcUr8Q9N2MBcqtZM2TjmEjY.JEYj7_2KjY_L0DUKdu0fWjb1cdmCvErCgKC.Y_8VfcM9R7.rk.D6GVk_GD7DuU45JOP6_meFwet2YrjC9YR3WBE6XLBc6JlUXjVcD_mYmbHmoEZwoTaVEvkiM5dVoJaGSLSL6xX3df41WuRv5zg5eCI; report-to cf-csp-endpoint",
       "cf-cache-status": "DYNAMIC",
-      "cf-ray": "a32aa6948f8403af-ZRH",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=K1qZRxDo0prPCqJ%2FW9DdVYitGZIXkdTPqReH%2FQwgswvNTMAR47InZgFRYGjKKz05B7TQb%2BqrOxseJQydYmFTLZAsahzVdwY1WTS%2Baj2RP2AkiQ2OSl6G6LMn8xMV2PMc8qpZpuchWQ%3D%3D\"}]}, {\"group\":\"cf-csp-endpoint\",\"max_age\":86400,\"endpoints\":[{\"url\":\"https://csp-reporting.cloudflare.com/cdn-cgi/script_monitor/report?m=BaZak1kK7NohJNkY2BIMGuxIcHKjw_lurSVHLHvpxQs-1796654931.3248727-1.0.1.1-sAK0ERhEbiQM7V2PxgcUr8Q9N2MBcqtZM2TjmEjY.JEYj7_2KjY_L0DUKdu0fWjb1cdmCvErCgKC.Y_8VfcM9R7.rk.D6GVk_GD7DuU45JOP6_meFwet2YrjC9YR3WBE6XLBc6JlUXjVcD_mYmbHmoEZwoTaVEvkiM5dVoJaGSLSL6xX3df41WuRv5zg5eCI\"}]}",
+      "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+      "cf-ray": "a6645568cb7a4335-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/Workshop_%C2%B7_Linolschnitt",
-    "timestamp": "2026-08-29T09:50:18.425Z"
+    "timestamp": "2026-12-07T14:48:51.677Z"
   },
   "hasData": true
 }

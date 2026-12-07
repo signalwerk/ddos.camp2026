@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:15 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:46 GMT",
       "content-type": "text/html; charset=UTF-8",
       "transfer-encoding": "chunked",
       "connection": "keep-alive",
@@ -11,17 +11,18 @@
       "vary": "Accept-Encoding,Cookie",
       "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
       "cache-control": "private, must-revalidate, max-age=0",
-      "x-request-id": "apKrV3rETjm7t7Uglpb4eQAAAas",
+      "x-request-id": "axbHTp_Jp4oeQqDyTLgO9gAAAY0",
+      "set-cookie": "cpPosIndex=1%401796654926%2313ad2b6881b8adf5ab2984fdc1d3489d; expires=Mon, 07 Dec 2026 14:48:56 GMT; Max-Age=10; path=/; secure; HttpOnly",
       "last-modified": "Tue, 18 Aug 2026 11:27:16 GMT",
       "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
       "cf-cache-status": "DYNAMIC",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=10pIVsoYYAMDdW9iC%2Bb7qhgf7KSquwJ2%2B7tVLcW%2B0SDJbBs7bEh5xhnMRY5c9c6pYGbLzpOO3qJrbb57gWhUgc3kli4O6%2FktgtR53C8dyxkdBgaJY00w7b7z6EEkaThq%2FfQcMqvzPUi%2BK4jGdMY6AQFmfQ%3D%3D\"}]}",
-      "cf-ray": "a32aa6825cbe1a65-ZRH",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ensHH9IdR2nOCc6pcsOsU1JM0UWGmOB1Cgmt%2BNf%2BylWnOxKpXsTkbA8ai5alce8LI5mhUc7xhQMXi8hBumMRszne8L%2Bi53580NnNy24TovZ8PzIAf3LBWDD3fQcbzXYyhfW21tjY1A%3D%3D\"}]}",
+      "cf-ray": "a6645547c9730d25-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/Benutzer:Tamberg",
-    "timestamp": "2026-08-29T09:50:15.492Z"
+    "timestamp": "2026-12-07T14:48:46.286Z"
   },
   "hasData": true
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "headers": {
-      "date": "Sat, 29 Aug 2026 09:50:17 GMT",
+      "date": "Mon, 07 Dec 2026 14:48:50 GMT",
       "content-type": "image/jpeg",
       "content-length": "106676",
       "connection": "keep-alive",
@@ -9,17 +9,16 @@
       "last-modified": "Fri, 31 Mar 2023 01:20:44 GMT",
       "etag": "\"1a0b4-5f82804a83cd2\"",
       "accept-ranges": "bytes",
-      "age": "2563",
       "cache-control": "max-age=14400",
-      "cf-cache-status": "HIT",
-      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=rJPltRk1Wf%2Fqr1zEJzGN7bemlPklYlLPcCisqXvhVOOX8zLk2rIbPsN215%2FdXWLaon6DQAC18RDVMm6G8sIHK8pacRY8L%2FlH3q%2BQz0ZkpCWyFo6yjWMRyAdPENZzaYgD4BR%2F6LRRvRmIATbnybNuj6IPag%3D%3D\"}]}",
+      "cf-cache-status": "MISS",
+      "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=EWETTHxixQ7PwVWF%2Fjh0xP6bPtEfuiqVZtTIKrY%2FGLg%2FP3UnSoaoXEkogHRXGGq0AycG5dtqXAAbkiiJ2ic8nJdxDa9Iegx4SWUW77o2KDK0qTmPZw%2FQEkSFPvTfQHke5l43q4wLIQ%3D%3D\"}]}",
       "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-      "cf-ray": "a32aa6917de41a65-ZRH",
+      "cf-ray": "a66455643e5a0d25-ZRH",
       "alt-svc": "h3=\":443\"; ma=86400"
     },
     "status": 200,
     "uri": "https://ddos.odenwilusenz.ch/images/thumb/f/fe/Ddos_nacht.jpg/1600px-Ddos_nacht.jpg?20230314182929=",
-    "timestamp": "2026-08-29T09:50:17.837Z"
+    "timestamp": "2026-12-07T14:48:50.624Z"
   },
   "hasData": true
 }
